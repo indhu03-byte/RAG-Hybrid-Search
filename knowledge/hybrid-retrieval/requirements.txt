@@ -1,0 +1,17 @@
+# Data loading
+datasets
+
+# Data handling
+pandas
+numpy
+
+# Retrieval
+bm25s
+
+# Embeddings (local) / rerank API
+sentence-transformers
+cohere
+
+# Utilities
+python-dotenv
+tqdm
